@@ -6,8 +6,6 @@
 [![ODS 3 - Saúde e Bem-Estar](https://img.shields.io/badge/ODS%20ONU-3%20Sa%C3%BAde%20e%20Bem--Estar-blue.svg)](https://sdgs.un.org/goals/goal3)
 [![FMU Tech Inovação](https://img.shields.io/badge/FMU%20Tech%20Inova%C3%A7%C3%A3o-2026.2-purple.svg)](#)
 
-https://github.com/user-attachments/assets/46f4cbf7-a897-48a6-a74a-937f3f9aebd3
-
 ---
 
 ## 👥 Identificação do grupo e entrega acadêmica
