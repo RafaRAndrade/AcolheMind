@@ -1,7 +1,4 @@
 
-
-https://github.com/user-attachments/assets/202ae014-a059-4bf1-be54-176dbec42722
-
 # AcolheMind 💙
 
 > **Plataforma móvel de suporte imediato e telepsicologia para pais e cuidadores de crianças neurodivergentes**
