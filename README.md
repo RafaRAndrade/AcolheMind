@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/202ae014-a059-4bf1-be54-176dbec42722
+
 # AcolheMind 💙
 
 > **Plataforma móvel de suporte imediato e telepsicologia para pais e cuidadores de crianças neurodivergentes**
@@ -111,3 +115,6 @@ COR                     HEX       APLICAÇÃO E HIERARQUIA DE UI/UX
 [ Branco ]             #FFFFFF   -> Fundo de cards e superfíces
 [ Cinza-escuro ]       #555B61   -> Subtítulos, legendas, datas e metadados.
 ========================================================================================
+
+
+https://github.com/user-attachments/assets/46f4cbf7-a897-48a6-a74a-937f3f9aebd3
