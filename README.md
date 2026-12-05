@@ -7,7 +7,7 @@
 [![FMU Tech Inovação](https://img.shields.io/badge/FMU%20Tech%20Inova%C3%A7%C3%A3o-2026.2-purple.svg)](#)
 
 
-https://github.com/user-attachments/assets/5d262615-11b6-448a-b55d-36d82b5b8ff0
+[![Assista ao vídeo](./imagens/capa_video.png)](https://www.youtube.com/watch?v=vaG8N6iBApw)
 
 ---
 
